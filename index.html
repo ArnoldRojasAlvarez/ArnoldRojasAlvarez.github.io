@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arnold Alvarez Rojas — Portfolio</title>
+  <meta name="description" content="Arnold Jafeth Alvarez Rojas — Computer Engineering student at TEC Costa Rica. VR research, systems programming, data engineering, and security.">
+  <meta property="og:title" content="Arnold Alvarez Rojas — Portfolio">
+  <meta property="og:description" content="From x86 Assembly to VR research — I learn by building close to the metal.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arnoldrojasalvarez.github.io">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80' font-family='monospace' fill='%232DE0A7'>&gt;_</text></svg>">
+</head>
+<body>
+
+  <a class="skip-link" href="#about">Skip to content</a>
+
+  <header class="nav" id="top">
+    <nav aria-label="Main navigation">
+      <a class="nav-brand" href="#top">artox<span class="cursor" aria-hidden="true">_</span></a>
+      <ul class="nav-links">
+        <li><a href="#about"><span class="addr" aria-hidden="true">0x01</span> about</a></li>
+        <li><a href="#projects"><span class="addr" aria-hidden="true">0x02</span> projects</a></li>
+        <li><a href="#collaborations"><span class="addr" aria-hidden="true">0x03</span> team</a></li>
+        <li><a href="#skills"><span class="addr" aria-hidden="true">0x04</span> skills</a></li>
+        <li><a href="#contact"><span class="addr" aria-hidden="true">0x05</span> contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ 0x00 BOOT / HERO ============ -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-boot mono" id="bootline" aria-hidden="true">[ OK ] loading profile…</p>
+          <h1>Arnold Jafeth<br>Alvarez Rojas</h1>
+          <p class="hero-role">Computer Engineering student · <a href="https://www.tec.ac.cr" rel="noopener">TEC Costa Rica</a></p>
+          <p class="hero-tagline">From x86 Assembly to VR research —<br>I learn by building close to the metal.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn" href="https://github.com/ArnoldRojasAlvarez" rel="noopener">GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/arnoldjafethalvarezrojas" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="hero-panel mono" aria-label="Current focus, styled as x86 registers">
+          <div class="panel-title"><span class="dot" aria-hidden="true"></span> registers</div>
+          <table class="registers">
+            <tbody>
+              <tr><td class="reg">eax</td><td class="arrow" aria-hidden="true">←</td><td>VR research · Agrilo (TEC + MacEwan)</td></tr>
+              <tr><td class="reg">ebx</td><td class="arrow" aria-hidden="true">←</td><td>data engineering · Databricks cert</td></tr>
+              <tr><td class="reg">ecx</td><td class="arrow" aria-hidden="true">←</td><td>security · CTF, web &amp; crypto</td></tr>
+              <tr><td class="reg">edx</td><td class="arrow" aria-hidden="true">←</td><td>AI-assisted dev · Claude Code</td></tr>
+              <tr><td class="reg">eip</td><td class="arrow" aria-hidden="true">←</td><td>San Carlos, Costa Rica</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 0x01 ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2><span class="addr mono" aria-hidden="true">0x01</span> About</h2>
+        <div class="about-grid">
+          <p>
+            I'm a Computer Engineering student at the <strong>Instituto Tecnológico de Costa Rica</strong>,
+            based in San Carlos. I got hooked on programming at the lowest level — my favorite project is
+            still an online chat written entirely in x86 Assembly — and that habit of understanding how
+            things work underneath stuck with me ever since.
+          </p>
+          <p>
+            Today I split my time between <strong>VR development</strong> on an international research
+            project with <strong>MacEwan University (Canada)</strong>, building lab simulations for Meta
+            Quest in Unity, and growing toward <strong>data engineering</strong> and
+            <strong>security</strong>. I build things to learn: if a topic interests me, I ship a project
+            with it.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 0x02 PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2><span class="addr mono" aria-hidden="true">0x02</span> Projects</h2>
+        <div class="cards">
+
+          <article class="card">
+            <div class="card-top mono"><span class="badge badge-research">research</span><span class="badge badge-private">private repo</span></div>
+            <h3>Agrilo</h3>
+            <p>VR lab simulation for <strong>Meta Quest</strong> — a research collaboration between TEC and
+            MacEwan University. I built a custom URP scrolling water shader with foam, drop-by-drop pipette
+            dispensing with visual feedback, and refined interactions through on-headset validation.</p>
+            <ul class="tags mono" aria-label="Technologies">
+              <li>Unity</li><li>C#</li><li>URP shaders</li><li>OpenXR</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-top mono"><span class="badge">personal</span></div>
+            <h3>tapo-beats</h3>
+            <p>Music-reactive smart lighting for TP-Link Tapo bulbs: real-time FFT beat detection, a custom
+            Alexa Skill for voice control, 7 visualization modes, and a Flask web dashboard.</p>
+            <ul class="tags mono" aria-label="Technologies">
+              <li>Python</li><li>Flask</li><li>Alexa Skill</li><li>FFT</li>
+            </ul>
+            <a class="card-link mono" href="https://github.com/ArnoldRojasAlvarez/tapo-beats" rel="noopener">source ↗</a>
+          </article>
+
+          <article class="card">
+            <div class="card-top mono"><span class="badge">university</span></div>
+            <h3>Chat online en Ensamblador</h3>
+            <p>A fully functional online chat written entirely in <strong>x86 Assembly</strong>. Real-time
+            networking with sockets at the bare-metal level, supporting up to three concurrent users.
+            Built with two teammates.</p>
+            <ul class="tags mono" aria-label="Technologies">
+              <li>x86 Assembly</li><li>Sockets</li><li>Networking</li>
+            </ul>
+            <a class="card-link mono" href="https://github.com/ArnoldRojasAlvarez/Chat-online-en-Ensamblador" rel="noopener">source ↗</a>
+          </article>
+
+          <article class="card">
+            <div class="card-top mono"><span class="badge">university</span></div>
+            <h3>Rust sockets &amp; threads</h3>
+            <p>Multi-threaded, socket-based application built in <strong>Rust</strong> for a programming
+            languages course — concurrency, networking, and memory safety in a systems language.</p>
+            <ul class="tags mono" aria-label="Technologies">
+              <li>Rust</li><li>Threads</li><li>Sockets</li>
+            </ul>
+            <a class="card-link mono" href="https://github.com/ArnoldRojasAlvarez/ProgrammingLenguaje1" rel="noopener">source ↗</a>
+          </article>
+
+          <article class="card">
+            <div class="card-top mono"><span class="badge">playground</span></div>
+            <h3>Emu8086 collection</h3>
+            <p>A growing collection of low-level experiments written for the 8086 — where the Assembly
+            love started. Small programs that poke at registers, interrupts, and video memory directly.</p>
+            <ul class="tags mono" aria-label="Technologies">
+              <li>8086 Assembly</li><li>Emu8086</li>
+            </ul>
+            <a class="card-link mono" href="https://github.com/ArnoldRojasAlvarez/Emu8086" rel="noopener">source ↗</a>
+          </article>
+
+          <article class="card">
+            <div class="card-top mono"><span class="badge">university</span></div>
+            <h3>IA-Study</h3>
+            <p>Artificial intelligence coursework and experiments in <strong>Prolog</strong> — logic
+            programming, knowledge representation, and search.</p>
+            <ul class="tags mono" aria-label="Technologies">
+              <li>Prolog</li><li>Logic programming</li>
+            </ul>
+            <a class="card-link mono" href="https://github.com/ArnoldRojasAlvarez/IA-Study" rel="noopener">source ↗</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 0x03 COLLABORATIONS ============ -->
+    <section id="collaborations" class="section">
+      <div class="container">
+        <h2><span class="addr mono" aria-hidden="true">0x03</span> Team collaborations</h2>
+        <p class="section-lead">Projects where I contribute as part of a development team — my specific work, traceable through merged pull requests.</p>
+
+        <div class="collab-list">
+          <article class="collab">
+            <header>
+              <h3>Petly</h3>
+              <span class="mono collab-meta">TypeScript · team project</span>
+            </header>
+            <p>A pet-care ecosystem with social features. I own the <strong>authentication and identity
+            area</strong>: registration and login flows, session persistence with auth guards, identity
+            verification with face detection and ID upload, and the pet review system (create, view, edit,
+            delete).</p>
+            <a class="card-link mono" href="https://github.com/ArnoldRojasAlvarez/Petly" rel="noopener">my fork ↗</a>
+          </article>
+
+          <article class="collab">
+            <header>
+              <h3>Operating Systems Project</h3>
+              <span class="mono collab-meta">Python · Docker · distributed systems</span>
+            </header>
+            <p>Distributed job-processing system with coordinator and workers. I added the
+            <strong>observability stack</strong> (Prometheus, Grafana, Loki), a WebSocket pub/sub endpoint,
+            chaos scenario injection for resilience testing, a batch CLI client, 39+ unit tests with async
+            fixtures, and got CI green.</p>
+            <a class="card-link mono" href="https://github.com/ArnoldRojasAlvarez/Operating-Systems-Project" rel="noopener">my fork ↗</a>
+          </article>
+
+          <article class="collab">
+            <header>
+              <h3>Operating Systems Project 2</h3>
+              <span class="mono collab-meta">Python · design patterns</span>
+            </header>
+            <p>Second phase of the distributed system. I built the <strong>worker pipeline</strong> applying
+            Object Pool, Bulkhead, Strategy, and Decorator patterns.</p>
+            <a class="card-link mono" href="https://github.com/ArnoldRojasAlvarez/Operating-Systems-Project-2" rel="noopener">my fork ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 0x04 SKILLS ============ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2><span class="addr mono" aria-hidden="true">0x04</span> Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3 class="mono">languages</h3>
+            <ul class="tags mono"><li>Python</li><li>C#</li><li>SQL</li><li>R</li><li>JavaScript</li><li>x86 Assembly</li><li>Rust</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="mono">data</h3>
+            <ul class="tags mono"><li>PostgreSQL</li><li>MySQL</li><li>Snowflake</li><li>Pandas</li><li>Jupyter</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="mono">vr / 3d</h3>
+            <ul class="tags mono"><li>Unity</li><li>Meta Quest</li><li>OpenXR</li><li>URP shaders</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="mono">security</h3>
+            <ul class="tags mono"><li>Kali Linux</li><li>Web exploitation</li><li>Crypto challenges</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="mono">tools</h3>
+            <ul class="tags mono"><li>Git</li><li>Docker</li><li>Linux</li><li>Prometheus</li><li>Grafana</li><li>Claude Code</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 0x05 CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2><span class="addr mono" aria-hidden="true">0x05</span> Contact</h2>
+        <p class="section-lead">Open to internships, research collaborations, and interesting problems.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/arnoldjafethalvarezrojas" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/ArnoldRojasAlvarez" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="mono">ret <span class="comment">; built from scratch — no frameworks, no templates</span></p>
+      <p class="mono comment">© <span id="year">2026</span> Arnold Jafeth Alvarez Rojas</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
